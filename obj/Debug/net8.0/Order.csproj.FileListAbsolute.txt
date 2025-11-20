@@ -1,0 +1,14 @@
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.GeneratedMSBuildEditorConfig.editorconfig
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.AssemblyInfoInputs.cache
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.AssemblyInfo.cs
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.csproj.CoreCompileInputs.cache
+/home/diogohenrique/Estudos/Projetos/Order/Order/bin/Debug/net8.0/Order
+/home/diogohenrique/Estudos/Projetos/Order/Order/bin/Debug/net8.0/Order.deps.json
+/home/diogohenrique/Estudos/Projetos/Order/Order/bin/Debug/net8.0/Order.runtimeconfig.json
+/home/diogohenrique/Estudos/Projetos/Order/Order/bin/Debug/net8.0/Order.dll
+/home/diogohenrique/Estudos/Projetos/Order/Order/bin/Debug/net8.0/Order.pdb
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.dll
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/refint/Order.dll
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.pdb
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/Order.genruntimeconfig.cache
+/home/diogohenrique/Estudos/Projetos/Order/Order/obj/Debug/net8.0/ref/Order.dll
